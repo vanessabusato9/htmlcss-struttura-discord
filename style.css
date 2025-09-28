@@ -69,3 +69,26 @@ header {
     min-height: 300px;
     width: 55%;
 }
+
+.small-column {
+    background-color: rgb(250, 192, 202);
+    min-height: 350px;
+    width: 40%;
+}
+
+.big-column {
+    background-color: rgb(77, 74, 233);
+    min-height: 350px;
+    width: 60%;
+}
+
+.bg-white {
+    min-height: 350px;
+    padding: 20px;
+}
+
+.bg-gray {
+    min-height: 350px;
+    background-color: rgb(202, 199, 199);
+    padding: 20px 0px;
+}
