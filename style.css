@@ -1,0 +1,54 @@
+/*GENERICS*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: sans-serif;
+}
+
+.boxed {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.flex-container {
+    display: flex;
+}
+
+/*GENERICS END*/
+
+header {
+    background-color: lightblue;
+    padding: 8px;
+}
+
+#header-container {
+    background-color: orange;
+}
+
+.dashed {
+    border: dashed 2px black;
+}
+
+.nav-logo {
+    width: 20%;
+}
+
+.nav-link {
+    width: 60%;
+    text-align: center;
+}
+
+.nav-login {
+    width: 20%;
+    text-align: right;
+}
+
+.nav-logo,
+.nav-link,
+.nav-login {
+    padding: 5px;
+}
