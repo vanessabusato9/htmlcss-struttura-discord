@@ -87,8 +87,20 @@ header {
     padding: 20px;
 }
 
-.bg-gray {
+.bg-gray-small {
     min-height: 350px;
     background-color: rgb(202, 199, 199);
     padding: 20px 0px;
+}
+
+.bg-gray-big {
+    min-height: 550px;
+    background-color: rgb(202, 199, 199);
+    padding: 20px 0px;
+}
+
+.bg-green {
+    background-color: green;
+    min-height: 550px;
+    width: 55%;
 }
