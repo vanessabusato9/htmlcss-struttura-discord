@@ -104,3 +104,27 @@ header {
     min-height: 550px;
     width: 55%;
 }
+
+.bg-black-big {
+    background-color: black;
+    min-height: 350px;
+    padding-top: 4px;
+    padding-bottom: 18px;
+}
+
+.bg-black-small {
+    background-color: black;
+    min-height: 20px;
+}
+
+.bg-salmon {
+    min-height: 350px;
+    background-color: rgb(253, 134, 120);
+    width: 30%;
+}
+
+.bg-aquamarine {
+    min-height: 350px;
+    background-color: rgb(9, 228, 155);
+    width: 70%;
+}
