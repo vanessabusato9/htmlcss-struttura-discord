@@ -22,11 +22,13 @@ body {
 
 header {
     background-color: lightblue;
-    padding: 8px;
+    padding: 8px 0px;
+    padding-bottom: 4px;
+    border: transparent;
 }
 
 #header-container {
-    background-color: orange;
+    background-color: rgb(245, 163, 12);
 }
 
 .dashed {
@@ -51,4 +53,19 @@ header {
 .nav-link,
 .nav-login {
     padding: 5px;
+}
+
+/*Main content*/
+.bg-blue {
+    background-color: rgb(9, 9, 105);
+    min-height: 300px;
+    padding-top: 25px;
+    padding-bottom: 25px;
+    margin-top: 8px;
+}
+
+.bg-fuchsia {
+    background-color: fuchsia;
+    min-height: 300px;
+    width: 55%;
 }
