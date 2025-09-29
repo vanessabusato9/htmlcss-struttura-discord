@@ -102,7 +102,6 @@ header {
 .bg-green {
     background-color: green;
     min-height: 550px;
-    width: 55%;
 }
 
 .bg-black-big {
@@ -110,11 +109,14 @@ header {
     min-height: 350px;
     padding-top: 4px;
     padding-bottom: 18px;
+    border-bottom: 3px solid gray;
 }
 
 .bg-black-small {
     background-color: black;
-    min-height: 20px;
+    min-height: 40px;
+    border-bottom: 2px solid gray;
+    padding-top: 10px;
 }
 
 .bg-salmon {
@@ -125,6 +127,21 @@ header {
 
 .bg-aquamarine {
     min-height: 350px;
-    background-color: rgb(9, 228, 155);
+    background-color: rgb(43, 138, 109);
     width: 70%;
+}
+
+.column {
+    width: 25%;
+    border-right: 2px dashed white;
+}
+
+#footer-container {
+    min-height: 30px;
+    background-color: aqua;
+    border: 1px solid rgb(27, 184, 184);
+    vertical-align: middle;
+    align-items: center;
+    justify-content: space-between;
+    font-size: small;
 }
