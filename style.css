@@ -114,8 +114,8 @@ header {
 
 .bg-black-small {
     background-color: black;
-    min-height: 40px;
-    border-bottom: 2px solid gray;
+    min-height: 50px;
+    border-bottom: 3px solid gray;
     padding-top: 10px;
 }
 
@@ -137,11 +137,23 @@ header {
 }
 
 #footer-container {
-    min-height: 30px;
+    min-height: 40px;
     background-color: aqua;
     border: 1px solid rgb(27, 184, 184);
     vertical-align: middle;
     align-items: center;
     justify-content: space-between;
     font-size: small;
+}
+
+.button {
+    border: 2px dashed black;
+    background-color: pink;
+    padding: 3px;
+}
+
+.nav-logo-footer {
+    background-color: pink;
+    padding: 3px;
+    border: 2px dashed black;
 }
